@@ -6,25 +6,25 @@ cask "veronica" do
     end
   end
 
-  version "0.14.0"
+  version "0.14.1"
 
   on_macos do
     on_arm do
-      sha256 "5cfbbfc87155c4a9533ca7c2a2dc249887b6b5122cdb61c7c2293c9ab4f0eb27"
+      sha256 "ce44a03cdc7904a4cbf8ba560f350b6f84398722972a57581ea847bd4041564c"
       url "https://github.com/mfenderov/veronica/releases/download/v#{version}/veronica_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ce4456b85fb111411dcf3a8a138227601ed7c11a83a9ee203b902fc205c60a05"
+      sha256 "5c092416f0d656707e5efca64a4b3034b21bbfad10b72a5540e92876da01d80b"
       url "https://github.com/mfenderov/veronica/releases/download/v#{version}/veronica_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "cac61fdf0e823818dfab434c86ef3ad61132a26e730d85061dc66a72588abbf0"
+      sha256 "a9645d6d5560707b9b6199a782eb8a64eb9f63c7ddc6c5a986805ce18bb7c1e3"
       url "https://github.com/mfenderov/veronica/releases/download/v#{version}/veronica_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0aee6b1dcfec667f1b5c09cf248ed8fe0f915e4978f4a1585153e9abd5fca985"
+      sha256 "54588a7623079e4b28dca75f280a643af768ece35aeb61c6eea8cb796e80d197"
       url "https://github.com/mfenderov/veronica/releases/download/v#{version}/veronica_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -38,6 +38,8 @@ cask "veronica" do
   end
 
   binary "veronica"
+  binary "veronica-llm"
+  binary "veronica-mcp"
 
   zap :not_required
 end
